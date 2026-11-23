@@ -47,7 +47,8 @@ def test_repr_smartphone(capsys):
     )
     captured = capsys.readouterr()
     assert "Smartphone(" in captured.out
-    assert "efficiency=95" in captured.out
+    assert "name='Iphone'" in captured.out
+    assert "quantity=8" in captured.out
 
 
 def test_repr_string_format():
